@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelechi Amadi</title>
+<meta name="description" content="Kelechi Amadi, entomologist and M.S. Biology student at Georgia College & State University, studies compost arthropods, agroecology and soil ecology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a warm, confident young naturalist; plain words, no jargon.
+   IDEA: a Berlese–Tullgren funnel: heat from above drives tiny animals down into the vial, the way the page draws out his work.
+   PICTURE: a large drawn funnel with lamp, compost on mesh, glass and vial; mites and springtails drop when the lamp is on.
+   COLOUR and TYPE: loam brown fields, moss green support, compost-heat orange accent; Archivo (wide, heavy) with Inter.
+   LAYOUT: name across the full width, funnel and intro beneath it; loam and light bands alternate to a loam footer. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#100b08);--tint:light-dark(#f6f0e8,#17100b);--ink:light-dark(#1f1510,#f2ebe2);--mute:light-dark(#66554a,#b9a89a);--line:light-dark(#e4d8cb,#30241b);--card:light-dark(#fff,#1a120d);--loam:light-dark(#24170f,#1c120b);--on:#f6efe6;--onmute:#cfbead;--moss:light-dark(#3d6a1d,#a6d672);--heat:#ff7a3d;--heatink:light-dark(#b23f0c,#ff9a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;font-variation-settings:"wdth" 108;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.2vw,50px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:20px;font-weight:700}
+a{color:inherit}p{margin:0 0 1em;max-width:68ch}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);margin:12px 0 28px;max-width:62ch}
+.btn{min-height:44px;padding:0 18px;border-radius:999px;font:600 15px/1 Inter,sans-serif;display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1.5px solid currentColor;color:inherit;background:none;cursor:pointer}
+.btn.hot{background:var(--heat);border-color:var(--heat);color:#1f1108}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 14.5px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.subh{margin:48px 0 4px}
+.tag{display:inline-block;font-size:13px;padding:3px 10px;border-radius:999px;background:var(--tint);border:1px solid var(--line);color:var(--mute)}
+:focus-visible{outline:3px solid var(--heat);outline-offset:2px}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--heat);color:#1f1108;padding:10px 14px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+.nav{background:var(--loam);color:var(--on);display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);border-bottom:1px solid #3a2a1f;z-index:5}
+.nav .mark{font:800 18px Archivo,sans-serif;font-variation-settings:"wdth" 112;text-decoration:none;white-space:nowrap}
+.nav .mark span{color:var(--heat)}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav li{flex:none}
+.nav ul a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;font-size:14.5px;color:var(--onmute);white-space:nowrap}
+.nav ul a:hover,.nav ul a[aria-current=true]{color:var(--on);background:#3a2a1f}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+@media(max-width:899px){.nav{flex-wrap:wrap;gap:4px}.nav ul{margin:0;width:100%}}
+</style>
+<header class="nav">
+  <a class="mark" href="#top">K<span>.</span>Amadi</a>
+  <ul id="navlist">
+    <li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#compost">Compost crew</a></li><li><a href="#publications">Publications</a></li><li><a href="#cv">CV</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+
+<main id="main">
+<style>
+.hero{background:var(--loam);color:var(--on);padding-top:clamp(28px,4vw,56px)}
+.hero h1{font-size:clamp(52px,10.6vw,150px);font-weight:850;font-variation-settings:"wdth" 116;letter-spacing:-.03em;line-height:.9;margin:0 0 clamp(18px,3vw,34px)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4.5vw,72px);align-items:center}
+.fun{margin:0}
+.fun svg{width:100%;height:auto;display:block;max-height:560px}
+.fun figcaption{color:var(--onmute);font-size:14.5px;margin-top:6px;max-width:52ch}
+.fctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:14px}
+.fctl .btn{border-color:#5a4232}.fctl .btn[aria-pressed=true]{background:var(--heat);border-color:var(--heat);color:#1f1108}
+.count{font-size:14.5px;color:var(--on)}
+.role{color:var(--onmute);font-size:15px;margin-bottom:12px}
+.hero h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:16px}
+.hero p.intro{color:#e6d9cb;font-size:17px}
+.hbtns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.hlinks a{color:var(--onmute);text-decoration-color:#6b5242;text-underline-offset:3px;padding:6px 0}
+.hlinks a:hover{color:var(--on)}
+.hero .tag{background:#33241a;border-color:#4a3628;color:#e6d9cb}
+.cone{opacity:0;transition:opacity .6s}.lit .cone{opacity:1}
+.bulb{fill:#6b5242;transition:fill .4s}.lit .bulb{fill:#fff1c2}
+.fun text{font:600 17px Inter,sans-serif;fill:#e6d9cb}
+#lampg{cursor:pointer}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="hero band" id="top">
+  <div class="in">
+    <h1 id="h-name">Kelechi Amadi</h1>
+    <div class="hgrid">
+      <figure class="fun lit" id="fun">
+        <svg id="funnel" viewBox="0 0 470 470" role="img" aria-labelledby="fun-t">
+          <title id="fun-t">A Berlese–Tullgren funnel: a lamp warms a compost sample on a mesh, and small arthropods fall through a glass funnel into a collecting vial.</title>
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="0%" r="80%"><stop offset="0" stop-color="#ffcf73" stop-opacity=".75"/><stop offset="1" stop-color="#ff7a3d" stop-opacity="0"/></radialGradient>
+            <linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".14"/></linearGradient>
+            <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4528"/><stop offset="1" stop-color="#3a2415"/></linearGradient>
+            <symbol id="mite" viewBox="-7 -7 14 14"><g stroke="#f4c7a1" stroke-width=".9" stroke-linecap="round"><path d="M-2-1-5.5-3M-2 0-6 0M-2 1-5.5 3M-1 2-3 5.5M2-1 5.5-3M2 0 6 0M2 1 5.5 3M1 2 3 5.5"/></g><circle r="3.3" fill="#e0582b"/><circle cx="-1" cy="-1.2" r="1" fill="#ff9c73"/></symbol>
+            <symbol id="spr" viewBox="-7 -7 14 14"><g stroke="#f3eadc" stroke-width=".8" stroke-linecap="round"><path d="M4 -.5 6.5-3M4 .5 6.5 3"/></g><ellipse rx="4.6" ry="1.7" fill="#efe6d8"/><circle cx="4.2" r="1.4" fill="#d9ccb8"/></symbol>
+          </defs>
+          <rect x="34" y="30" width="9" height="420" rx="3" fill="#4a3426"/><rect x="34" y="30" width="2" height="420" fill="#6e5140"/>
+          <ellipse cx="190" cy="456" rx="160" ry="9" fill="#120a05" opacity=".55"/>
+          <rect x="38" y="60" width="132" height="8" rx="3" fill="#4a3426"/>
+          <polygon class="cone" points="140,118 280,118 330,198 90,198" fill="url(#glow)"/>
+          <g id="lampg"><path d="M150 66h120l32 52H118z" fill="#ff7a3d"/><path d="M150 66h120l6 10H144z" fill="#ffa070"/>
+          <ellipse class="bulb" cx="210" cy="120" rx="24" ry="7"/></g>
+          <rect x="104" y="158" width="212" height="40" rx="7" fill="url(#soil)"/>
+          <g fill="#7d9a3c"><ellipse cx="140" cy="168" rx="9" ry="3" transform="rotate(-18 140 168)"/><ellipse cx="236" cy="172" rx="10" ry="3" transform="rotate(14 236 172)"/></g>
+          <g fill="#a8794c"><ellipse cx="186" cy="166" rx="7" ry="2.6"/><ellipse cx="282" cy="180" rx="8" ry="2.6" transform="rotate(-10 282 180)"/><circle cx="122" cy="186" r="3"/><circle cx="210" cy="184" r="2.5"/><circle cx="262" cy="164" r="2.2"/></g>
+          <line x1="104" y1="199" x2="316" y2="199" stroke="#d8c8b4" stroke-width="2" stroke-dasharray="3 3"/>
+          <path d="M98 202h224l-98 136h-28z" fill="url(#glass)" stroke="#e8dccd" stroke-opacity=".55" stroke-width="1.5"/>
+          <path d="M104 206l90 128" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+          <rect x="196" y="338" width="28" height="30" fill="url(#glass)" stroke="#e8dccd" stroke-opacity=".55" stroke-width="1.5"/>
+          <rect x="174" y="368" width="72" height="80" rx="12" fill="#fff" fill-opacity=".07" stroke="#e8dccd" stroke-opacity=".6" stroke-width="1.5"/>
+          <rect x="179" y="392" width="62" height="51" rx="9" fill="#bfe08a" fill-opacity=".2"/>
+          <g id="vialbugs"></g><g id="bugs"></g>
+          <g stroke="#8a6d58" stroke-width="1.2"><path d="M306 92h28M318 178h16M262 262h72M248 410h86"/></g>
+          <text x="340" y="98">Lamp</text><text x="340" y="172">Compost</text><text x="340" y="192">on a mesh</text><text x="340" y="268">Funnel</text><text x="340" y="403">Vial of</text><text x="340" y="423">ethanol</text>
+        </svg>
+        <div class="fctl">
+          <button class="btn" id="lamp" type="button" aria-pressed="true">Lamp on</button>
+          <span class="count" id="count" aria-live="polite">Extracted so far: 0 mites, 0 springtails</span>
+        </div>
+        <figcaption>A Berlese–Tullgren funnel, the tool I use most. The lamp dries the sample from the top, so the animals move down, drop through the mesh and land in the vial. Tap the lamp to switch it.</figcaption>
+      </figure>
+      <div>
+        <p class="role" id="h-role"></p>
+        <h2 id="h-tag"></h2>
+        <p class="intro" id="h-intro"></p>
+        <div class="hbtns" id="h-btns"></div>
+        <ul class="chips" id="h-int" aria-label="Research interests"></ul>
+        <div class="hlinks" id="h-links"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.agrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px);margin-top:28px}
+.pic{width:min(220px,60%);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--loam);color:var(--heat);font:850 64px Archivo,sans-serif;font-variation-settings:"wdth" 116;overflow:hidden;margin-bottom:22px}
+.pic img{width:100%;height:100%;object-fit:cover}
+.pic.ph{aspect-ratio:4/5;border-radius:22px;width:min(280px,100%)}
+dl.facts{margin:0}dl.facts dt{font-size:13.5px;color:var(--mute);margin-top:14px}dl.facts dd{margin:2px 0 0;font-weight:500}
+.news h3{margin-bottom:12px}.news ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.news li{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}.news b{display:block;font-size:13.5px;color:var(--heatink);font-weight:600}
+@media(max-width:960px){.agrid{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.news{grid-column:1/-1}}
+@media(max-width:620px){.agrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+  <div class="in">
+    <h2>About</h2>
+    <div class="agrid">
+      <div><div class="pic" id="pic"></div><dl class="facts" id="facts"></dl></div>
+      <div id="bio"></div>
+      <div class="news"><h3>Latest</h3><ol id="news"></ol></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#research{background:var(--tint)}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.rcard:hover{border-color:var(--mute)}
+.rcard p{margin:0;color:var(--mute);font-size:15.5px}
+.lab{align-self:flex-start;font:500 13px/1.35 Archivo,sans-serif;font-variation-settings:"wdth" 80;border:1px solid var(--line);background:var(--bg);padding:6px 10px 6px 22px;position:relative;color:var(--ink)}
+.lab::before{content:"";position:absolute;left:8px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--heat)}
+.meth{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding:0;list-style:none}
+.rcard .st{font-size:13.5px;font-weight:600;color:var(--moss)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(18px,3vw,48px);background:var(--loam);color:var(--on);border-radius:22px;padding:clamp(22px,3.4vw,44px);margin:0 0 36px}
+.feat h3{font-size:clamp(24px,2.7vw,34px);font-weight:800;margin:14px 0 18px}
+.feat p{color:#e6d9cb;font-size:16.5px}.feat p:last-child{margin-bottom:0}
+.feat .lab{background:#2a1c12;color:var(--on);border-color:#4a3628}
+.feat .tag{background:#33241a;border-color:#4a3628;color:#e6d9cb}
+@media(max-width:760px){.feat{grid-template-columns:minmax(0,1fr)}}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.photos figure{margin:0}.photos figure:first-child{grid-column:span 2}
+.photos button{display:block;width:100%;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;background:var(--line)}
+.photos img{display:block;width:100%;height:clamp(240px,30vw,400px);object-fit:cover}
+.photos figcaption{font-size:15px;margin-top:8px}.photos figcaption span{color:var(--mute);font-size:14px;margin-left:6px}
+#lb{border:0;padding:0;background:none;max-width:min(1100px,94vw);color:#f6efe6}
+#lb::backdrop{background:rgba(16,10,6,.88)}
+#lb img{display:block;max-width:100%;max-height:78vh;border-radius:12px;margin:0 auto}
+#lb .bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+#lb .bar p{margin:0 auto 0 0;font-size:15px}
+#lb .btn{border-color:#6b5242;color:#f6efe6;min-height:40px}
+@media(max-width:700px){.photos{grid-template-columns:minmax(0,1fr)}.photos figure:first-child{grid-column:auto}}
+</style>
+<section class="band" id="research">
+  <div class="in">
+    <h2>Research</h2>
+    <p class="lede" id="r-lede"></p>
+    <div id="r-feat"></div>
+    <div class="chips" id="r-filt" role="group" aria-label="Filter research"></div>
+    <div class="rgrid" id="r-grid"></div>
+    <h3 class="subh" id="ph-title">At the compost site</h3>
+    <div class="photos" id="photos"></div>
+  </div>
+</section>
+<dialog id="lb" aria-label="Photo viewer"><img id="lb-img" alt=""><div class="bar"><p id="lb-cap"></p><button class="btn" type="button" id="lb-prev">Previous</button><button class="btn" type="button" id="lb-next">Next</button><button class="btn" type="button" id="lb-close">Close</button></div></dialog>
+
+<style>
+#compost{background:var(--loam);color:var(--on)}
+#compost .lede{color:var(--onmute)}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.web{position:relative;height:540px;border:1px solid #3a2a1f;border-radius:20px;background:#1a110a}
+.web svg{position:absolute;inset:0;width:100%;height:100%}
+.web line{stroke:#6b5242;stroke-width:1.6;transition:stroke .3s,opacity .3s}
+.web line.hot{stroke:var(--heat);stroke-width:2.6}.web.sel line:not(.hot){opacity:.25}
+.node{position:absolute;transform:translate(-50%,-50%);width:min(150px,22%);min-height:52px;padding:6px 8px;border-radius:14px;border:1.5px solid #5a4232;background:#2a1c12;color:var(--on);font:600 14px/1.2 Inter,sans-serif;cursor:pointer;text-align:center}
+.node small{display:block;font-weight:500;font-size:12.5px;color:var(--onmute);margin-top:2px}
+.node.near{border-color:var(--heat)}.node[aria-pressed=true]{background:var(--heat);border-color:var(--heat);color:#1f1108}.node[aria-pressed=true] small{color:#3d1d0a}
+.tier{position:absolute;right:14px;font-size:13px;color:#a8917f;text-align:right}
+.info{background:#2a1c12;border:1px solid #3a2a1f;border-radius:20px;padding:24px}
+.info .role2{color:var(--heat);font-weight:600;font-size:14px;margin:6px 0 12px}
+.info p{color:#e6d9cb;font-size:15.5px}
+.info h4{margin:16px 0 6px;font:600 13.5px Inter,sans-serif;color:var(--onmute)}
+.info .jump{display:flex;flex-wrap:wrap;gap:6px}
+.info .jump button{min-height:36px;padding:0 12px;border-radius:999px;border:1px solid #5a4232;background:none;color:var(--on);font:500 14px Inter,sans-serif;cursor:pointer}
+.info .none{color:#a8917f;font-size:14px}
+@media(max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.web{height:660px}.node{width:44%}.tier{display:none}}
+</style>
+<section class="band" id="compost">
+  <div class="in">
+    <h2>Meet the compost crew</h2>
+    <p class="lede" id="c-lede"></p>
+    <div class="cgrid">
+      <div class="web" id="web"><svg id="websvg" aria-hidden="true"></svg></div>
+      <div class="info" id="info" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.plist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.pub{display:grid;grid-template-columns:120px minmax(0,1fr);gap:20px;padding:26px 0;border-bottom:1px solid var(--line)}
+.pub .yr{font:800 34px/1 Archivo,sans-serif;font-variation-settings:"wdth" 110;color:var(--heatink)}
+.pub .yr.rv{font-size:22px}
+.pub .yr small{display:block;font:600 13px Inter,sans-serif;color:var(--mute);margin-top:8px}
+.pub h3{font-size:clamp(19px,2vw,23px);margin-bottom:8px}
+.pub .au{color:var(--mute);margin:0 0 4px;font-size:15.5px}.pub .au b{color:var(--ink)}
+.pub .ve{font-style:italic;margin:0 0 10px}
+.pub .sum{font-size:15.5px;margin:0 0 14px}
+.pub .acts{display:flex;flex-wrap:wrap;gap:8px}
+.pub .acts .btn{min-height:40px;font-size:14px;border-color:var(--line)}
+@media(max-width:620px){.pub{grid-template-columns:minmax(0,1fr);gap:8px}.pub .yr{font-size:26px}}
+</style>
+<section class="band" id="publications">
+  <div class="in">
+    <h2>Publications and talks</h2>
+    <p class="lede">Every item has a citation you can copy with one tap.</p>
+    <div class="chips" id="p-filt" role="group" aria-label="Filter publications"></div>
+    <ol class="plist" id="p-list"></ol>
+  </div>
+</section>
+
+<style>
+#cv{background:var(--tint)}
+#cv .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 40px}
+#cv h2{font-size:clamp(26px,3vw,38px)}
+#cv p{margin:10px 0 0;color:var(--mute)}
+</style>
+<section class="band" id="cv">
+  <div class="in">
+    <div><h2>The full record is in my CV</h2><p>Teaching, mentoring, awards, memberships, conferences and skills, kept up to date.</p></div>
+    <div id="cv-btn"></div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--loam);color:var(--on)}
+.mails{display:grid;gap:14px;margin:28px 0}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.mail .k{width:110px;color:var(--onmute);font-size:14.5px}
+.mail .v{font:700 clamp(19px,2.4vw,28px)/1.2 Archivo,sans-serif;font-variation-settings:"wdth" 104;overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:6px;text-decoration-color:#6b5242}
+.mail .btn{min-height:40px;font-size:14px;border-color:#5a4232}
+#contact .hlinks{margin-top:8px}
+.addr{color:var(--onmute);margin-top:22px;font-size:15px}
+footer{background:var(--loam);color:#a8917f;border-top:1px solid #3a2a1f;padding:20px max(5vw,16px);font-size:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;font-size:15px;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:9;max-width:90vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.oops{background:#ffe1d1;color:#3d1d0a;padding:16px max(5vw,16px);font-size:15px}
+</style>
+<section class="band" id="contact">
+  <div class="in">
+    <h2 id="c-title">Let’s talk insects, soil or compost.</h2>
+    <div class="mails" id="mails"></div>
+    <div class="hlinks" id="c-links"></div>
+    <p class="addr" id="addr"></p>
+  </div>
+</section>
+</main>
+<footer><div class="in" id="foot"></div></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- ============================================================
+     YOUR CONTENT LIVES HERE. Edit text between the quotes.
+     Every item ends with a comma. Copy a block to add one more.
+     Leave a field as "" to hide it. Full guide: HOW-TO-UPDATE.md
+     ============================================================ -->
+<script>
+window.SITE = {
+  profile: {
+    name: "Kelechi Amadi",
+    role: "M.S. Biology student and Graduate Teaching Assistant, Georgia College & State University",
+    tagline: "I study the tiny animals that turn food waste into living soil.",
+    intro: "Compost is a climate solution, but can it withstand climate change? My MSc research tests how warming affects the chemistry and biology of mature compost. I work across agroecology, soil ecology and entomology.",
+    interests: ["Entomology", "Compost ecology", "Soil ecology", "Agroecology", "Environmental biology"],
+    email: "kelechi.amadi@bobcats.gcsu.edu",   // professional, shown first
+    emailPersonal: "kelechia8@gmail.com",      // backup that outlives your student account
+    cv: "Kelechi_Amadi_CV.pdf",    // to update your CV, replace this PDF with a new one of the SAME name
+    photo: "img/kelechi-amadi.jpg",
+    photoAlt: "Kelechi Amadi smiling, in a blazer and patterned tie",
+    office: "Integrated Science Complex, Georgia College & State University, Milledgeville, GA 31061",
+    links: [
+      { label: "Google Scholar", url: "https://scholar.google.com/citations?hl=en&user=UEciPB8AAAAJ" },
+      { label: "ORCID", url: "https://orcid.org/0000-0003-2917-6846" },
+      { label: "ResearchGate", url: "https://www.researchgate.net/profile/Kelechi-Amadi" },
+      { label: "LinkedIn", url: "https://www.linkedin.com/in/kelechi-amadi-28b0581b5" },
+    ],
+    facts: [
+      { k: "Now", v: "M.S. Biology, Georgia College & State University (expected December 2027)" },
+      { k: "Thesis (in progress)", v: "Can a Climate Solution Withstand Climate Change? Warming Effects on the Chemistry and Biology of Mature Compost" },
+      { k: "Advisors", v: "Dr. Bruce A. Snyder and Dr. Allison Rick VandeVoort" },
+      { k: "Before", v: "B.Sc. Animal and Environmental Biology, major in Entomology and Pest Management, University of Port Harcourt, Nigeria (2021)" },
+      { k: "Based in", v: "Milledgeville, Georgia, USA" },
+    ],
+    bio: [
+      "I’m an entomologist training in soil and compost ecology. I’m doing my M.S. in Biology in the Department of Biological and Environmental Science at Georgia College & State University (GCSU), where I also teach as a Graduate Teaching Assistant.",
+      "My thesis tests how experimental warming affects mature compost, from its chemical properties to the mites and springtails living in it. I started with a small pilot study on whether liming the campus compost affected its microarthropods, and I help turn food waste from campus into compost that improves the soil.",
+      "I got here through entomology at the University of Port Harcourt in Nigeria. There I extracted soil mites from oil palm plantations, raised blow flies for forensic work, surveyed mosquitoes and used aquatic insects to judge river health. I’ve also worked as an environmental intern at the Port Harcourt Refining Company and taught science in secondary schools.",
+    ],
+    updated: "December 2026",
+  },
+
+  news: [
+    { when: "November 2026", text: "Attended and volunteered at the Georgia University Research Conference (GURC)." },
+    { when: "2026", text: "Our GBIF-based study of insect diversity in Nigeria was published in Ecology and Evolution." },
+    { when: "April 2026", text: "Received the E. O. Wilson Scholarship in Biological and Environmental Sciences at GCSU." },
+    { when: "Spring 2026", text: "Started teaching the Biological Process lab at GCSU." },
+  ],
+
+  research: {
+    lede: "My thesis work is in Georgia. Earlier projects in Nigeria built the field and lab skills I use now, and GCSU coursework took me into water microbiology and forensic entomology. Use the filters to switch between them.",
+    // Your main project, shown large above the cards. Delete this block to hide it.
+    featured: {
+      label: "MSc thesis · in progress · GCSU · 2026–",
+      title: "Can a Climate Solution Withstand Climate Change? Warming Effects on the Chemistry and Biology of Mature Compost",
+      text: [
+        "Food waste is growing with the world’s population and demand for food, yet little of it is recycled. In landfills it releases methane. Composting keeps food waste out of landfills and turns it into a nutrient-rich amendment for farm soils.",
+        "But compost may itself be vulnerable to the climate change it helps to mitigate. In soils, warming typically speeds up microbial respiration and nitrogen mineralisation. Compost may respond in the same way, but few studies have tested this directly. In this project, we are investigating how experimental warming affects the chemical properties of mature compost.",
+      ],
+      tags: ["Experimental warming", "Compost chemistry", "Nitrogen mineralisation", "Microbial respiration", "Mites and springtails"],
+    },
+    groups: [ { id: "now", label: "Now at GCSU" }, { id: "course", label: "Coursework" }, { id: "ng", label: "Nigeria" } ],
+    start: "Now at GCSU",   // which filter is selected when the page opens ("All" shows everything)
+    items: [
+      { group: "now", status: "Pilot study, 2026", title: "Liming and compost microarthropods", label: "USA: Georgia, Milledgeville · GCSU compost site",
+        text: "My first project at GCSU, to get to know the system. The VandeVoort lab was monitoring the campus compost and liming it, so I checked whether the lime affected its microarthropods.",
+        methods: ["Berlese funnels", "Arthropod taxonomy", "Soil amendment"] },
+      { group: "now", status: "Ongoing", title: "Who lives in compost", label: "USA: Georgia, Milledgeville · GCSU · 2026–",
+        text: "Biodiversity, identification and ecology of compost microarthropods, especially mites and springtails, alongside composting food waste from campus to improve soil.",
+        methods: ["Microscopy", "Arthropod taxonomy", "Composting"] },
+      { group: "course", status: "Course project, Spring 2026", title: "Tracing faecal contamination in a campus creek", label: "USA: Georgia, Milledgeville · creek on the GCSU campus",
+        text: "For Advanced Microbiology, I measured E. coli at six sites along the creek over four weeks, then used host-specific DNA markers to trace the source. Every site was above the US EPA recreational water threshold. A rat marker turned up at two sites; human and dog markers did not.",
+        methods: ["IDEXX Quanti-Tray", "DNA extraction", "Microbial source tracking (PCR)", "R"] },
+      { group: "course", status: "Class seminar, Fall 2026", title: "How insects help solve crimes", label: "USA: Georgia, Milledgeville · GCSU",
+        text: "A seminar on the utility of forensic entomology in crime investigation: how insects date a death, show whether a body was moved, and reveal drugs or poisons (entomotoxicology). It builds on my undergraduate work rearing blow flies.",
+        methods: ["Forensic entomology", "Science communication"] },
+      { group: "ng", status: "Published 2026", title: "Insects of Nigeria from GBIF records", label: "Nigeria: nationwide · GBIF data",
+        text: "From 49,854 GBIF occurrence records we found 19 orders, 305 families, 2,515 genera and 5,880 species, and estimated that the records capture only about 21% of Nigeria’s real insect diversity.",
+        methods: ["R", "Biodiversity data"] },
+      { group: "ng", status: "2020–2022", title: "Soil mites under oil palm", label: "Nigeria: Rivers State, Choba · UniPort",
+        text: "How oil palm plantations affect the number of soil mites. I helped collect soil samples, extracted the arthropods and identified them with keys.",
+        methods: ["Soil coring", "Berlese–Tullgren funnel", "Identification keys"] },
+      { group: "ng", status: "2020–2022", title: "Forensic entomology with blow flies", label: "Nigeria: Rivers State, Choba · UniPort",
+        text: "Reared guinea pigs and larvae of the blow fly Lucilia sericata, then used blow fly (Calliphoridae) development to estimate time of death in post-mortem analysis.",
+        methods: ["Insect rearing", "Forensic entomology"] },
+      { group: "ng", status: "2020–2022", title: "Mosquitoes and stagnant water", label: "Nigeria: Rivers State · University of Port Harcourt Teaching Hospital",
+        text: "An environmental survey around the teaching hospital, collecting mosquitoes to show how stagnant water raises the risk of mosquito-borne disease such as malaria.",
+        methods: ["Field survey", "Mosquito collection"] },
+      { group: "ng", status: "2020–2022", title: "Aquatic insects as river health checks", label: "Nigeria: Rivers State, Aluu River · UniPort",
+        text: "Identified aquatic insects in the Aluu River and collected water samples to see how pollution shows up in insect communities, using the insects as bioindicators.",
+        methods: ["Water sampling", "Bioindicators"] },
+      { group: "ng", status: "2020–2022", title: "Pollinators of velvet tamarind", label: "Nigeria: Rivers State · UniPort",
+        text: "Collaborative work identifying the insects that pollinate velvet tamarind, to add to what is known about the plant’s pollinators.",
+        methods: ["Field collection", "Taxonomy"] },
+      { group: "ng", status: "2020–2022", title: "Building the department insectarium", label: "Nigeria: UniPort, all 3 campuses",
+        text: "Collected and identified arthropods across the university’s three campuses using James Castner’s photographic identification guides, for the department collection and class practicals.",
+        methods: ["Field collection", "Curation", "Excel, SPSS, R"] },
+    ],
+  },
+
+  // Photos: put image files in the img folder, then add a line here. The first photo shows larger.
+  photosTitle: "At the GCSU compost site",
+  photos: [
+    { src: "img/compost-site-march-2026.jpg", when: "March 2026", caption: "Compost rows at the GCSU compost site in spring",
+      alt: "Long rows of dark compost on grass, with trees coming into leaf behind them" },
+    { src: "img/compost-site-january-2026.jpg", when: "January 2026", caption: "The same rows in winter",
+      alt: "The same compost rows in winter under a grey sky, with bare and evergreen trees behind" },
+  ],
+
+  crew: {
+    lede: "Mites and springtails are the microarthropods I study. This is a simplified view of where they sit in the compost food web. Tap any group to see what it eats and what eats it. My thesis asks how warming reshapes this community.",
+    start: "springtails",
+    tiers: [ ["Predators", 4], ["Grazers", 30], ["Microbes", 58], ["Fuel", 80] ],
+    nodes: [
+      { id: "predmites", name: "Predatory mites", role: "Predators · Mesostigmata", x: 50, y: 12, mx: 50, my: 7,
+        text: "Fast-moving hunters. In compost they eat nematodes, springtails, other mites and fly eggs." },
+      { id: "springtails", name: "Springtails", role: "Grazers · Collembola", x: 15, y: 40, mx: 27, my: 27,
+        text: "Tiny six-legged animals that graze mostly on fungi, along with bacteria and decaying material. Many can flick themselves into the air with a spring folded under the body." },
+      { id: "astig", name: "Astigmatid mites", role: "Grazers · Astigmata", x: 38, y: 40, mx: 73, my: 27,
+        text: "Soft-bodied mites that breed quickly in moist, rich material like compost, feeding on fungi, bacteria and decaying matter. Many acarologists treat them as an offshoot of the oribatid mites, though some DNA studies disagree." },
+      { id: "oribatids", name: "Oribatid mites", role: "Grazers · Oribatida", x: 62, y: 40, mx: 27, my: 45,
+        text: "Slow, heavily armoured mites that feed on fungi and decaying material. Their armour protects them from many predators, and they are often among the most numerous arthropods in soil." },
+      { id: "nema", name: "Nematodes", role: "Grazers · roundworms", x: 85, y: 40, mx: 73, my: 45,
+        text: "Microscopic roundworms, not arthropods. Many graze on bacteria or fungi, and they are a main food for predatory mites." },
+      { id: "fungi", name: "Fungi", role: "Decomposers", x: 30, y: 68, mx: 27, my: 65,
+        text: "They break down tough plant material and are the main food for springtails and many mites." },
+      { id: "bact", name: "Bacteria", role: "Decomposers", x: 70, y: 68, mx: 73, my: 65,
+        text: "They do much of the chemical breakdown, and their activity is what heats compost up." },
+      { id: "waste", name: "Food waste and leaves", role: "Fuel", x: 50, y: 90, mx: 50, my: 88,
+        text: "Kitchen scraps, leaf litter and other organic matter: the starting point for everyone above." },
+    ],
+    // each pair is [food, eater]
+    links: [ ["waste","fungi"], ["waste","bact"], ["waste","astig"], ["waste","oribatids"], ["fungi","springtails"], ["bact","springtails"],
+             ["fungi","astig"], ["bact","astig"], ["fungi","oribatids"], ["fungi","nema"], ["bact","nema"],
+             ["springtails","predmites"], ["astig","predmites"], ["nema","predmites"] ],
+  },
+
+  me: "K. Amadi",   // your name as it appears in author lists, shown in bold
+  publications: [
+    { type: "Paper", year: 2026, authors: "Obi, E., M. da Silva Lima, K. Amadi, and M. C. Abajue",
+      title: "Diversity and Distribution Patterns of Insects in Nigeria: A GBIF-Based Appraisal",
+      venue: "Ecology and Evolution", details: "16, no. 8: e74090", doi: "10.1002/ece3.74090",
+      summary: "Using 49,854 GBIF records, we mapped insect diversity across Nigeria’s major biomes and estimated that current records cover only about 21% of the country’s true insect diversity.",
+      links: [ { label: "Code (Dryad)", url: "https://doi.org/10.5061/dryad.p5hqbzm37" } ] },
+    // type "Under review": no year or journal shown. When accepted, change type to "Paper" and add year, venue and doi.
+    { type: "Under review", year: 2026, authors: "Obi, E., P. Conceição, K. Amadi, and T. Badejo",
+      title: "How well is Africa’s oribatid mite (Acari: Oribatida) diversity documented? A literature-based assessment",
+      venue: "Manuscript under review", details: "", doi: "",
+      summary: "A literature-based look at how well Africa’s oribatid mites, one of the most abundant groups of soil animals, have been documented, and where the survey gaps are.",
+      links: [] },
+    { type: "Talk", year: 2021, authors: "K. Amadi and M. A. E. Noutcha",
+      title: "Lice infestation: a threat to achieving sustainable development goals in guinea pig farming",
+      venue: "Annual Conference of the Entomological Society of Nigeria (ESN), University of Uyo, Nigeria", details: "", doi: "", summary: "", links: [] },
+  ],
+
+};
+</script>
+
+<script>
+{
+const S = window.SITE;
+const $ = (q) => document.querySelector(q);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const url = (u) => (/^\s*(javascript|data|vbscript):/i.test(u || "") ? "#" : esc(u));
+const ext = (u) => (/^https?:/i.test(u) ? ' target="_blank" rel="noopener"' : "");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const toastEl = $("#toast"); let tt;
+const toast = (m) => { toastEl.textContent = m; toastEl.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => toastEl.classList.remove("show"), 2600); };
+async function copy(text, what) {
+  try { await navigator.clipboard.writeText(text); toast(what + " copied"); }
+  catch (e) {
+    const t = document.createElement("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0"; document.body.append(t); t.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {}
+    t.remove(); toast(ok ? what + " copied" : "Couldn’t copy. Here it is: " + text);
+  }
+}
+function filters(box, labels, onPick, start) {
+  const all = labels.includes("All") ? labels : ["All", ...labels], st = start || all[0];
+  box.innerHTML = all.map((l) => `<button class="chip" type="button" aria-pressed="${l === st}" data-v="${esc(l)}">${esc(l)}</button>`).join("");
+  box.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return;
+    box.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); onPick(b.dataset.v); });
+}
+
+if (!S) {
+  document.body.insertAdjacentHTML("afterbegin", '<div class="oops"><b>The content block has a typo.</b> Check the last thing you changed between <code>window.SITE = {</code> and the closing <code>};</code>. Usually it is a missing comma, quote or bracket.</div>');
+} else {
+  const P = S.profile;
+  const linkRow = (P.links || []).map((l) => `<a href="${url(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("");
+
+  // hero
+  $("#h-name").textContent = P.name; $("#h-role").textContent = P.role; $("#h-tag").textContent = P.tagline; $("#h-intro").textContent = P.intro;
+  $("#h-btns").innerHTML = `<a class="btn hot" href="#research">See my research</a><a class="btn" href="#contact">Get in touch</a>` + (P.cv ? `<a class="btn" href="${url(P.cv)}" target="_blank" rel="noopener">Download CV</a>` : "");
+  $("#h-int").innerHTML = (P.interests || []).map((t) => `<li class="tag">${esc(t)}</li>`).join("");
+  $("#h-links").innerHTML = linkRow;
+
+  // about
+  $("#pic").classList.toggle("ph", !!P.photo);
+  $("#pic").innerHTML = P.photo ? `<img src="${url(P.photo)}" alt="${esc(P.photoAlt)}">` : `<span aria-hidden="true">${esc(P.name.split(" ").map((w) => w[0]).join("").slice(0, 2))}</span>`;
+  $("#facts").innerHTML = (P.facts || []).map((f) => `<dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd>`).join("");
+  $("#bio").innerHTML = (P.bio || []).map((p) => `<p>${esc(p)}</p>`).join("");
+  $("#news").innerHTML = (S.news || []).map((n) => `<li><b>${esc(n.when)}</b>${esc(n.text)}</li>`).join("");
+
+  // research
+  const R = S.research;
+  $("#r-lede").textContent = R.lede;
+  const F = R.featured;
+  if (F) $("#r-feat").innerHTML = `<article class="feat"><div><span class="lab">${esc(F.label)}</span><h3>${esc(F.title)}</h3><ul class="meth">${(F.tags || []).map((t) => `<li class="tag">${esc(t)}</li>`).join("")}</ul></div><div>${(F.text || []).map((p) => `<p>${esc(p)}</p>`).join("")}</div></article>`;
+  const gl = Object.fromEntries(R.groups.map((g) => [g.label, g.id]));
+  const drawR = (pick) => { const items = R.items.filter((r) => pick === "All" || r.group === gl[pick]);
+    $("#r-grid").innerHTML = items.map((r) => `<article class="rcard"><span class="lab">${esc(r.label)}</span><span class="st">${esc(r.status)}</span><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p><ul class="meth">${(r.methods || []).map((m) => `<li class="tag">${esc(m)}</li>`).join("")}</ul></article>`).join(""); };
+  const rStart = R.start || "All";
+  filters($("#r-filt"), [...R.groups.map((g) => g.label), "All"], drawR, rStart); drawR(rStart);
+
+  // photos + viewer
+  const PH = S.photos || [], lb = $("#lb"); let cur = 0;
+  $("#ph-title").textContent = S.photosTitle || ""; $("#ph-title").hidden = !PH.length;
+  $("#photos").innerHTML = PH.map((p, i) => `<figure><button type="button" data-ph="${i}" aria-label="Enlarge photo: ${esc(p.caption)}"><img src="${url(p.src)}" alt="${esc(p.alt)}" loading="lazy"></button><figcaption>${esc(p.caption)}<span>${esc(p.when)}</span></figcaption></figure>`).join("");
+  const show = (i) => { cur = (i + PH.length) % PH.length; const p = PH[cur]; $("#lb-img").src = p.src; $("#lb-img").alt = p.alt; $("#lb-cap").textContent = `${p.caption} · ${p.when}`; $("#lb-prev").hidden = $("#lb-next").hidden = PH.length < 2; };
+  $("#photos").addEventListener("click", (e) => { const b = e.target.closest("[data-ph]"); if (!b) return; show(+b.dataset.ph); if (typeof lb.showModal === "function") lb.showModal(); });
+  $("#lb-close").addEventListener("click", () => lb.close());
+  $("#lb-prev").addEventListener("click", () => show(cur - 1)); $("#lb-next").addEventListener("click", () => show(cur + 1));
+  lb.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(cur - 1); if (e.key === "ArrowRight") show(cur + 1); });
+  lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+
+  // compost food web
+  const C = S.crew, web = $("#web"), wsvg = $("#websvg"), info = $("#info");
+  $("#c-lede").textContent = C.lede;
+  const byId = Object.fromEntries(C.nodes.map((n) => [n.id, n]));
+  web.insertAdjacentHTML("beforeend", C.nodes.map((n) => `<button class="node" type="button" data-id="${esc(n.id)}" aria-pressed="false">${esc(n.name)}<small>${esc(n.role)}</small></button>`).join(""));
+  (C.tiers || []).forEach(([t, y]) => web.insertAdjacentHTML("beforeend", `<span class="tier" style="top:${y}%">${t}</span>`));
+  let sel = C.start;
+  const nb = (id) => web.querySelector(`.node[data-id="${id}"]`);
+  const mq = matchMedia("(max-width:640px)");
+  function place() { const m = mq.matches; C.nodes.forEach((n) => { const b = nb(n.id); b.style.left = (m ? n.mx : n.x) + "%"; b.style.top = (m ? n.my : n.y) + "%"; }); }
+  function drawWeb() {
+    place();
+    wsvg.innerHTML = C.links.map(([a, b]) => { const A = nb(a), B = nb(b); if (!A || !B) return "";
+      const hot = a === sel || b === sel;
+      return `<line class="${hot ? "hot" : ""}" x1="${A.offsetLeft}" y1="${A.offsetTop}" x2="${B.offsetLeft}" y2="${B.offsetTop}"/>`; }).join("");
+  }
+  function pick(id) {
+    sel = id; const n = byId[id]; if (!n) return;
+    const eats = C.links.filter((l) => l[1] === id).map((l) => l[0]), eatenBy = C.links.filter((l) => l[0] === id).map((l) => l[1]);
+    web.classList.add("sel");
+    web.querySelectorAll(".node").forEach((b) => { const i = b.dataset.id; b.setAttribute("aria-pressed", i === id); b.classList.toggle("near", eats.includes(i) || eatenBy.includes(i)); });
+    const list = (ids, none) => ids.length ? `<div class="jump">${ids.map((i) => `<button type="button" data-id="${esc(i)}">${esc(byId[i].name)}</button>`).join("")}</div>` : `<p class="none">${none}</p>`;
+    info.innerHTML = `<h3>${esc(n.name)}</h3><p class="role2">${esc(n.role)}</p><p>${esc(n.text)}</p><h4>Eats</h4>${list(eats, "Nothing in this web. It is the starting point.")}<h4>Eaten by</h4>${list(eatenBy, "Nothing in this simplified web.")}`;
+    drawWeb();
+  }
+  web.addEventListener("click", (e) => { const b = e.target.closest(".node"); if (b) pick(b.dataset.id); });
+  info.addEventListener("click", (e) => { const b = e.target.closest("button[data-id]"); if (b) { pick(b.dataset.id); nb(b.dataset.id).focus(); } });
+  const webRO = new ResizeObserver(drawWeb); webRO.observe(web);
+  pick(sel);
+
+  // publications
+  const kinds = [...new Set(S.publications.map((p) => p.type))];
+  const rv = (p) => p.type === "Under review";
+  const cite = (p) => rv(p) ? `${p.authors}. Under review. ${p.title}.` : `${p.authors}. ${p.year}. ${p.title}. ${p.venue}${p.details ? " " + p.details : ""}.${p.doi ? " https://doi.org/" + p.doi : ""}`;
+  const bold = (a) => esc(a).replace(esc(S.me || ""), (m) => `<b>${m}</b>`);
+  const pubs = [...S.publications].sort((a, b) => b.year - a.year);
+  const drawP = (k) => { $("#p-list").innerHTML = pubs.map((p, i) => [p, i]).filter(([p]) => k === "All" || p.type === k).map(([p, i]) => `<li class="pub"><div class="yr${rv(p) ? " rv" : ""}">${rv(p) ? "In review" : esc(p.year)}<small>${rv(p) ? "Manuscript" : esc(p.type)}</small></div><div><h3>${esc(p.title)}</h3><p class="au">${bold(p.authors)}</p><p class="ve">${esc(p.venue)}${p.details ? ", " + esc(p.details) : ""}</p>${p.summary ? `<p class="sum">${esc(p.summary)}</p>` : ""}<div class="acts">${p.doi ? `<a class="btn" href="https://doi.org/${url(p.doi)}" target="_blank" rel="noopener">Read the paper</a>` : ""}${(p.links || []).map((l) => `<a class="btn" href="${url(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("")}<button class="btn" type="button" data-cite="${i}">Copy citation</button></div></div></li>`).join(""); };
+  filters($("#p-filt"), kinds, drawP); drawP("All");
+  $("#p-list").addEventListener("click", (e) => { const b = e.target.closest("[data-cite]"); if (b) copy(cite(pubs[+b.dataset.cite]), "Citation"); });
+
+  // cv band
+  $("#cv").hidden = !P.cv;
+  $("#cv-btn").innerHTML = P.cv ? `<a class="btn hot" href="${url(P.cv)}" target="_blank" rel="noopener">Download CV (PDF)</a>` : "";
+
+  // contact
+  const mails = [["Professional", P.email], ["Personal", P.emailPersonal]].filter((m) => m[1]);
+  $("#mails").innerHTML = mails.map(([k, v]) => `<div class="mail"><span class="k">${k}</span><a class="v" href="mailto:${url(v)}">${esc(v)}</a><button class="btn" type="button" data-mail="${esc(v)}">Copy</button></div>`).join("");
+  $("#mails").addEventListener("click", (e) => { const b = e.target.closest("[data-mail]"); if (b) copy(b.dataset.mail, "Email address"); });
+  $("#c-links").innerHTML = linkRow + (P.cv ? `<a href="${url(P.cv)}" target="_blank" rel="noopener">CV (PDF)</a>` : ""); $("#addr").textContent = P.office;
+  $("#foot").textContent = `© ${new Date().getFullYear()} ${P.name} · Last updated ${P.updated}`;
+
+  // nav highlight
+  const links = [...document.querySelectorAll("#navlist a")];
+  const navIO = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) links.forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + en.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("main section[id]").forEach((s) => navIO.observe(s));
+}
+
+// Berlese funnel
+const NS = "http://www.w3.org/2000/svg", fig = $("#fun"), lampBtn = $("#lamp"), bugsG = $("#bugs"), vialG = $("#vialbugs"), countEl = $("#count");
+let on = !reduce, live = [], last = 0, spawnAt = 0, n = { mite: 0, spr: 0 }, visible = true, raf = 0;
+const tally = () => { countEl.textContent = `Extracted so far: ${n.mite} mite${n.mite === 1 ? "" : "s"}, ${n.spr} springtail${n.spr === 1 ? "" : "s"}`; };
+function bug(type, x, y, r) { const u = document.createElementNS(NS, "use"); u.setAttribute("href", "#" + type); u.setAttribute("width", "13"); u.setAttribute("height", "13"); u.setAttribute("x", "-6.5"); u.setAttribute("y", "-6.5"); u.setAttribute("transform", `translate(${x} ${y}) rotate(${r})`); return u; }
+function settle(type, r) { const x = 186 + Math.random() * 48, y = 404 + Math.random() * 34; vialG.append(bug(type, x, y, r)); n[type]++; tally(); while (vialG.childNodes.length > 40) vialG.firstChild.remove(); }
+function spawn() { const type = Math.random() < 0.6 ? "mite" : "spr", x0 = 120 + Math.random() * 180, y0 = 166 + Math.random() * 24, r = Math.random() * 360;
+  if (reduce) { settle(type, r); return; }
+  const el = bug(type, x0, y0, r); bugsG.append(el); live.push({ el, type, x0, y0, r, t: 0, d: 1900 + Math.random() * 900, ph: Math.random() * 6 }); }
+function step(ts) {
+  const dt = last ? Math.min(ts - last, 50) : 16; last = ts;
+  if (on && ts > spawnAt) { spawn(); spawnAt = ts + 380 + Math.random() * 420; }
+  live = live.filter((b) => { b.t += dt; const p = Math.min(b.t / b.d, 1), e = p * p;
+    const y = b.y0 + (420 - b.y0) * e; const k = Math.min(Math.max((y - b.y0) / (338 - b.y0), 0), 1);
+    const x = b.x0 + (210 - b.x0) * k + Math.sin(b.t / 140 + b.ph) * 3 * (1 - k);
+    b.el.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(b.r + b.t / 8).toFixed(0)})`);
+    if (p >= 1) { b.el.remove(); settle(b.type, b.r); return false; } return true; });
+  raf = (visible && (on || live.length)) ? requestAnimationFrame(step) : 0; if (!raf) last = 0;
+}
+const run = () => { if (!raf && !reduce && visible) raf = requestAnimationFrame(step); };
+function setLamp(v) { on = v; fig.classList.toggle("lit", on); lampBtn.setAttribute("aria-pressed", on); lampBtn.textContent = on ? "Lamp on" : "Lamp off"; if (on) { if (reduce) { spawn(); spawn(); spawn(); } else run(); } }
+lampBtn.addEventListener("click", () => setLamp(!on));
+$("#lampg").addEventListener("click", () => setLamp(!on));
+const funIO = new IntersectionObserver((es) => { visible = es[0].isIntersecting; if (visible) run(); }); funIO.observe(fig);
+setLamp(on); tally();
+}
+</script>
+</body>
+</html>
