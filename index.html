@@ -391,7 +391,7 @@ if (!S) {
   else $("#avatar").innerHTML = `<span aria-hidden="true">${initials}</span>`;
   $("#brand").textContent = P.name;
   $("#h-name").textContent = P.name; $("#h-role").textContent = P.role; $("#h-tag").textContent = P.tagline; $("#h-intro").textContent = P.intro;
-  $("#h-btns").innerHTML = `<a class="btn pri" href="#research">See my research</a><a class="btn" href="#contact">Get in touch</a>` + cvLink("btn", "Download CV");
+  $("#h-btns").innerHTML = `<a class="btn pri" href="#research">See my research</a><a class="btn" href="#contact">Get in touch</a>` ...<a class="btn" href="#contact">Get in touch</a>;
   $("#h-int").innerHTML = (P.interests || []).map((t) => `<li class="tag">${esc(t)}</li>`).join("");
   $("#h-links").innerHTML = linkRow;
 
