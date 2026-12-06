@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kelechi Amadi</title>
 <meta name="description" content="Kelechi Amadi, M.S. Biology student at Georgia College & State University, studies how warming affects the chemistry and biology of mature compost, including its mites and springtails.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="256x256" href="logo-mark.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +46,14 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 
 <style>
 .nav{background:var(--bg);display:flex;align-items:center;gap:16px;padding:8px max(5vw,16px);border-bottom:1px solid var(--line);z-index:5}
-.nav .mark{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.nav .mark{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;flex:none}
+.mark .lm{width:40px;height:40px;flex:none;display:block}
+.mark .wm{height:22px;width:auto;display:block}
+.mark .wm-dark{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mark .wm-light{display:none}:root:not([data-theme=light]) .mark .wm-dark{display:block}}
+:root[data-theme=dark] .mark .wm-light{display:none}:root[data-theme=dark] .mark .wm-dark{display:block}
+.mark .txt{display:none;font-weight:700;font-size:17px;color:var(--ink);white-space:nowrap}
+.mark.noimg .wm{display:none!important}.mark.noimg .txt{display:inline}
 .nav ul{display:flex;gap:2px;list-style:none;margin:0 0 0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav li{flex:none}
 .nav ul a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;text-decoration:none;font-size:15px;color:var(--mute);white-space:nowrap}
@@ -54,7 +64,7 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 @media(max-width:899px){.nav{flex-wrap:wrap;gap:4px}.nav .theme{margin-left:auto}.nav ul{order:3;margin:0;width:100%}}
 </style>
 <header class="nav">
-  <a class="mark" href="#top" id="brand">Kelechi Amadi</a>
+  <a class="mark" href="#top" id="brand" aria-label="Kelechi Amadi, back to top"><img class="lm" src="logo-mark.png" alt="" width="40" height="40"><img class="wm wm-light" src="wordmark-on-light.png" alt="" width="158" height="22"><img class="wm wm-dark" src="wordmark-on-dark.png" alt="" width="158" height="22"><span class="txt">Kelechi Amadi</span></a>
   <ul id="navlist">
     <li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#updates">News updates</a></li><li><a href="#contact">Contact</a></li>
   </ul>
@@ -265,7 +275,7 @@ window.SITE = {
     imageCaption: "Compost rows at the GCSU compost site, January 2026.",
     text: [
       "Food waste is growing with the world’s population and demand for food, yet little of it is recycled. In landfills it releases methane. Composting keeps food waste out of landfills and turns it into a nutrient-rich amendment for farm soils.",
-      "But compost may itself be vulnerable to the climate change it helps to mitigate. In soils, warming typically speeds up microbial respiration and nitrogen mineralisation. Compost may respond in the same way, but few studies have tested this directly. In this project, I am investigating how experimental warming affects the chemical properties of mature compost.",
+      "But compost may itself be vulnerable to the climate change it helps to mitigate. In soils, warming typically speeds up microbial respiration and nitrogen mineralisation. Compost may respond in the same way, but few studies have tested this directly. In this project, we are investigating how experimental warming affects the chemical properties of mature compost.",
     ],
     tags: ["Experimental warming", "Compost chemistry", "Nitrogen mineralisation", "Microbial respiration", "Mites and springtails"],
   },
@@ -371,7 +381,17 @@ const sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 const moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
 const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : sysDark.matches;
 const paintBtn = () => { const d = isDark(); tbtn.innerHTML = d ? sun : moon; tbtn.setAttribute("aria-label", d ? "Switch to light mode" : "Switch to dark mode"); };
-tbtn.addEventListener("click", () => { const next = isDark() ? "light" : "dark"; root.dataset.theme = next; try { localStorage.setItem("theme", next); } catch (e) {} paintBtn(); });
+// a manual choice is remembered; choosing the same theme as the device goes back to following the device
+tbtn.addEventListener("click", () => {
+  const next = isDark() ? "light" : "dark", sys = sysDark.matches ? "dark" : "light";
+  if (next === sys) { delete root.dataset.theme; try { localStorage.removeItem("theme"); } catch (e) {} }
+  else { root.dataset.theme = next; try { localStorage.setItem("theme", next); } catch (e) {} }
+  paintBtn();
+});
+// logo files missing? show the name as text instead of broken images
+{ const brand = $("#brand");
+  brand.querySelectorAll("img").forEach((i) => { const bad = () => { if (i.classList.contains("lm")) i.remove(); else brand.classList.add("noimg"); };
+    if (i.complete && !i.naturalWidth) bad(); else i.addEventListener("error", bad); }); }
 sysDark.addEventListener("change", paintBtn);
 new MutationObserver(paintBtn).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
 paintBtn();
@@ -389,7 +409,6 @@ if (!S) {
   if (P.cover) $("#cover").append(pic(P.cover, P.coverAlt, () => hero.classList.add("nocover"))); else hero.classList.add("nocover");
   if (P.photo) $("#avatar").append(pic(P.photo, P.photoAlt, (i) => { i.remove(); $("#avatar").innerHTML = `<span aria-hidden="true">${initials}</span>`; }));
   else $("#avatar").innerHTML = `<span aria-hidden="true">${initials}</span>`;
-  $("#brand").textContent = P.name;
   $("#h-name").textContent = P.name; $("#h-role").textContent = P.role; $("#h-tag").textContent = P.tagline; $("#h-intro").textContent = P.intro;
   $("#h-btns").innerHTML = `<a class="btn pri" href="#research">See my research</a><a class="btn" href="#contact">Get in touch</a>`;
   $("#h-int").innerHTML = (P.interests || []).map((t) => `<li class="tag">${esc(t)}</li>`).join("");
